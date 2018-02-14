@@ -25,4 +25,23 @@ type block struct {
 
 ## Frontend structure
 
-TBD
+A block is represented as a dictionary with the following properties:
+
+* `year`
+* `month`
+* `day`
+* `startHour`
+* `startMinute`
+* `endHour`
+* `endMinute`
+* `color` (as a number)
+* `desc` (a string)
+
+Example block:
+
+```javascript
+{year:2019, month:1, day:20,
+startHour:10, startMinute:0,
+endHour:12, endMinute:0,
+color:0xFF0000, desc:"blah"}
+```
