@@ -7,7 +7,9 @@ A block consists, abstractly, of:
 1. Start time
 2. End time
 3. Color
-4. Description
+4. Title
+5. Description
+6. Tags
 
 Futurely, more data, such as creator, who has access, and possibly more.
 
@@ -19,7 +21,10 @@ type block struct {
 	End time.Time //start and end time should be in the same day!
 	
 	Color int
+        Title string
 	Desc string
+
+        Tags []string
 }
 ```
 
@@ -35,7 +40,9 @@ A block is represented as a dictionary with the following properties:
 * `endHour`
 * `endMinute`
 * `color` (as a number)
+* `title` (a string)
 * `desc` (a string)
+* `tags` (a list of strings)
 
 Example block:
 
@@ -43,5 +50,7 @@ Example block:
 {year:2019, month:1, day:20,
 startHour:10, startMinute:0,
 endHour:12, endMinute:0,
-color:0xFF0000, desc:"blah"}
+color:0xFF0000,
+title:"blah", desc:"el blah",
+tags:["blah","blahblah"]}
 ```
