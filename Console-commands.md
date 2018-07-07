@@ -11,7 +11,7 @@ Idea: add optional flag to specify if output should be computer or human formatt
 
 # Command list
 
-### Add
+## Add
 
 `add YEAR MONTH DAY STARTHOUR STARTMINUTE ENDHOUR ENDMINUTE TITLE [-d DESC] [-c COLOR] [-t TAG1 TAG2 ...]`
 
@@ -30,7 +30,7 @@ This is the most basic example.
 
 Shows off all the features. Quotation marks for grouping text. Has a red color, description, and three tags.
 
-### Remove
+## Remove
 
 `remove ID`
 
@@ -40,7 +40,7 @@ Removes the block of the given id
 #### Return value
 None.
 
-### List
+## List
 
 `list`
 
@@ -50,7 +50,7 @@ Lists the saved blocks
 #### Return value
 The blocks are pretty printed, one in each line. Not to be used for computer purposes.
 
-### ListDay
+## ListDay
 
 `listDay YEAR MONTH DAY`
 
@@ -60,7 +60,7 @@ Lists the saved blocks for the given day
 #### Return value
 Like `list`, but only that day
 
-### ListDayJSON
+## ListDayJSON
 
 `listDayJSON YEAR MONTH DAY`
 
@@ -70,7 +70,7 @@ Lists the saved blocks in a computer readable manner
 #### Return value
 A JSON string, representing a list of the blocks in a javascript-compatible manner. For details on the format, see the blocks page of the wiki.
 
-### Save
+## Save
 
 `save FILENAME`
 
@@ -80,7 +80,7 @@ Saves the schedule in memory to a file
 #### Return value
 None.
 
-### Load
+## Load
 
 `load FILENAME`
 
