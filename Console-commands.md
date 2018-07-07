@@ -13,17 +13,22 @@ Idea: add optional flag to specify if output should be computer or human formatt
 
 ### Add
 
-`add YEAR MONTH DAY STARTHOUR STARTMINUTE ENDHOUR ENDMINUTE DESC`
-
-Notice: to be reviewed, as not enough information is given by far!
+`add YEAR MONTH DAY STARTHOUR STARTMINUTE ENDHOUR ENDMINUTE TITLE [-d DESC] [-c COLOR] [-t TAG1 TAG2 ...]`
 
 #### Function
-Adds to the database a block with the given arguments. The times are given as numbers. The placeholder color is blue. (0x0000FF)
+Adds to the database a block with the given arguments. The times are given as numbers. The color is given in hexadecimal format red green blue (see examples).
 
 #### Return value
 Returns the id of the block added, in decimal format
 
-Todo: pay attention to the time zone this is located in, as we will indubitably run into problems with this in the long run. As of right now, the used time zone is UTC.
+#### Examples
+`add 2018 1 1 12 00 13 30 Lunch`
+
+This is the most basic example.
+
+`add 2018 12 24 23 00 24 00 "Christmas unboxing" -d "It's almost christmas. Go near the tree to ready for midnight!" -c FF0000 -t christmas gifts important`
+
+Shows off all the features. Quotation marks for grouping text. Has a red color, description, and three tags.
 
 ### Remove
 
@@ -44,4 +49,5 @@ Lists the saved blocks
 
 #### Return value
 The blocks are pretty printed, one in each line. Not to be used for computer purposes.
+
 
