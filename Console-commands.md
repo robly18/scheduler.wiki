@@ -50,4 +50,43 @@ Lists the saved blocks
 #### Return value
 The blocks are pretty printed, one in each line. Not to be used for computer purposes.
 
+### ListDay
+
+`listDay YEAR MONTH DAY`
+
+#### Function
+Lists the saved blocks for the given day
+
+#### Return value
+Like `list`, but only that day
+
+### ListDayJSON
+
+`listDayJSON YEAR MONTH DAY`
+
+#### Function
+Lists the saved blocks in a computer readable manner
+
+#### Return value
+A JSON string, representing a list of the blocks in a javascript-compatible manner. For details on the format, see the blocks page of the wiki.
+
+### Save
+
+`save FILENAME`
+
+#### Function
+Saves the schedule in memory to a file
+
+#### Return value
+None.
+
+### Load
+
+`load FILENAME`
+
+#### Function
+Loads a saved schedule. Caution: erases all data in memory.
+
+#### Return value
+None.
 
